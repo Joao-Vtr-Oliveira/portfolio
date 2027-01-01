@@ -57,15 +57,43 @@ describe('Projects', () => {
 			.toBe('https://atronos-forge.com');
 	});
 
-	it('opens a deep dive with distinct products and verified public links', async () => {
+	it('opens a deep dive with distinct products, localized alts, and reduced-motion-safe videos', async () => {
 		fixture.nativeElement.querySelector('.forge-button').click();
 		await fixture.whenStable();
 		fixture.detectChanges();
 		const dialog = document.querySelector('mat-dialog-container');
 		expect(dialog?.textContent).toContain('Dungeon Master');
 		expect(dialog?.textContent).toContain('IndexedDB');
+		expect(dialog?.querySelector('img[src="/images/atronos-forge/dm-battle-desktop.webp"]'))
+			.toBeTruthy();
+		expect(dialog?.querySelector('img[src="/images/atronos-forge/hub.webp"]')?.getAttribute('alt'))
+			.toContain('Atronos Forge Hub');
+		const videos = Array.from(dialog?.querySelectorAll('video') ?? []);
+		expect(videos.length).toBe(3);
+		for (const video of videos) {
+			expect(video.hasAttribute('autoplay')).toBe(false);
+			expect(video.getAttribute('preload')).toBe('none');
+		}
+		const control = dialog?.querySelector<HTMLButtonElement>('.sv-control');
+		expect(control).toBeTruthy();
+		expect(control?.textContent?.trim()).toBe('Reproduzir');
 		expect(dialog?.querySelector('a[href="https://player.atronos-forge.com/"]'))
 			.toBeTruthy();
+		dialog?.querySelector<HTMLButtonElement>('.detail-close')?.click();
+	});
+
+	it('localizes Atronos Forge modal alt texts and video labels in English', async () => {
+		component.i18n.setFromUrl('/en');
+		fixture.detectChanges();
+		fixture.nativeElement.querySelector('.forge-button').click();
+		await fixture.whenStable();
+		fixture.detectChanges();
+		const dialog = document.querySelector('mat-dialog-container');
+		expect(dialog?.querySelector('img[src="/images/atronos-forge/hub.webp"]')?.getAttribute('alt'))
+			.toContain('in English');
+		expect(dialog?.querySelector('img[src="/images/atronos-forge/dm-battle-desktop.webp"]')?.getAttribute('alt'))
+			.toContain('Bridge of the Cinder Watch');
+		expect(dialog?.querySelector('.sv-control')?.textContent?.trim()).toBe('Play');
 		dialog?.querySelector<HTMLButtonElement>('.detail-close')?.click();
 	});
 });

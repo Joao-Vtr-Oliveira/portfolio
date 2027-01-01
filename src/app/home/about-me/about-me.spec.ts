@@ -29,6 +29,6 @@ describe('AboutMe', () => {
   })
   it('mentions infrastructure and CI/CD work', () => {
     expect(fixture.nativeElement.textContent).toContain('GitHub Actions');
-    expect(fixture.nativeElement.textContent).toContain('Cloudflare Tunnel');
+    expect(fixture.nativeElement.textContent).toContain('Supabase');
   });
 });
