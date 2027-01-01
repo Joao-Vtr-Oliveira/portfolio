@@ -17,7 +17,11 @@
 figure { margin: 1.4rem 0 0; }
 figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line-2); border-radius: var(--r-sm); }
 .detail-wide img { width: 100%; }
-.detail-mobile img { width: min(100%, 300px); }
+.detail-mobile { max-width: 300px; }
+.detail-mobile img { width: 100%; }
+.detail-media-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 300px)); align-items: start; gap: 1.5rem; margin-top: 1.4rem; }
+.detail-media-pair figure { margin: 0; }
+.detail-video-wide { margin-top: 1.4rem; }
 figcaption { margin-top: .6rem; color: var(--muted); font-family: var(--font-mono); font-size: .72rem; letter-spacing: .06em; }
 .detail-decisions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin: 1.2rem 0 0; padding: 0; list-style: none; counter-reset: d; }
 .detail-decisions li { position: relative; padding: 1.2rem 1.2rem 1.2rem 3.2rem; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--glass); counter-increment: d; }

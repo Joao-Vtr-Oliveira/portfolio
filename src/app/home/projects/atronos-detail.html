@@ -12,19 +12,64 @@
 		<section aria-labelledby="hub-heading" class="detail-section">
 			<div class="detail-heading"><img src="/images/atronos-forge/hub-mark.svg" width="42" height="42" alt="" /><div><span>01 / {{ i18n.t('detail.hub') }}</span><h3 id="hub-heading">Hub</h3></div></div>
 			<p>{{ i18n.t('detail.hubText') }}</p>
-			<figure class="detail-wide"><img src="/images/atronos-forge/hub.webp" alt="Página inicial pública do Hub, apresentando o Player e o Dungeon Master como experiências da mesma plataforma" width="1440" height="950" loading="lazy" /><figcaption>{{ i18n.t('detail.caption.hub') }}</figcaption></figure>
+			<figure class="detail-wide"><img src="/images/atronos-forge/hub.webp" [alt]="i18n.t('detail.alt.hub')" width="2880" height="1920" loading="lazy" /><figcaption>{{ i18n.t('detail.caption.hub') }}</figcaption></figure>
 		</section>
 
 		<section aria-labelledby="player-heading" class="detail-section">
 			<div class="detail-heading"><img src="/images/atronos-forge/player-mark.svg" width="42" height="42" alt="" /><div><span>02 / {{ i18n.t('detail.player') }}</span><h3 id="player-heading">Player</h3></div></div>
 			<p>{{ i18n.t('detail.playerText') }}</p>
-			<figure class="detail-mobile"><img src="/images/atronos-forge/player-play-mobile.webp" alt="Player no celular: ficha de teste no cockpit Jogar, com HP, CA, iniciativa e ações de sessão" width="390" height="844" loading="lazy" /><figcaption>{{ i18n.t('detail.caption.player') }}</figcaption></figure>
+			<div class="detail-media-pair">
+				<figure class="detail-mobile"><img src="/images/atronos-forge/player-bolo-mobile.webp" [alt]="i18n.t('detail.alt.player')" width="780" height="1688" loading="lazy" /><figcaption>{{ i18n.t('detail.caption.player') }}</figcaption></figure>
+				<app-showcase-video
+					variant="mobile"
+					webmSrc="/videos/atronos-forge/player-cockpit-loop.webm"
+					mp4Src="/videos/atronos-forge/player-cockpit-loop.mp4"
+					posterSrc="/images/atronos-forge/player-cockpit-poster.webp"
+					[width]="390"
+					[height]="844"
+					[caption]="i18n.t('detail.video.cockpitCaption')"
+					[ariaLabel]="i18n.t('detail.video.cockpitAria')"
+					[playLabel]="i18n.t('detail.video.play')"
+					[pauseLabel]="i18n.t('detail.video.pause')"
+					[reducedMotionLabel]="i18n.t('detail.video.reducedMotion')"
+				/>
+			</div>
+			<div class="detail-video-wide">
+				<app-showcase-video
+					variant="wide"
+					webmSrc="/videos/atronos-forge/player-themes-search-loop.webm"
+					mp4Src="/videos/atronos-forge/player-themes-search-loop.mp4"
+					posterSrc="/images/atronos-forge/player-themes-search-poster.webp"
+					[width]="1280"
+					[height]="760"
+					[caption]="i18n.t('detail.video.themesCaption')"
+					[ariaLabel]="i18n.t('detail.video.themesAria')"
+					[playLabel]="i18n.t('detail.video.play')"
+					[pauseLabel]="i18n.t('detail.video.pause')"
+					[reducedMotionLabel]="i18n.t('detail.video.reducedMotion')"
+				/>
+			</div>
 		</section>
 
 		<section aria-labelledby="dm-heading" class="detail-section">
 			<div class="detail-heading"><img src="/images/atronos-forge/dm-mark.svg" width="42" height="42" alt="" /><div><span>03 / {{ i18n.t('detail.dm') }}</span><h3 id="dm-heading">Dungeon Master</h3></div></div>
 			<p>{{ i18n.t('detail.dmText') }}</p>
-			<figure class="detail-wide"><img src="/images/atronos-forge/dm-encounter-desktop.webp" alt="Dungeon Master no desktop: construtor de encontros com campos para participantes, contexto e eventos de combate" width="1440" height="745" loading="lazy" /><figcaption>{{ i18n.t('detail.caption.dm') }}</figcaption></figure>
+			<figure class="detail-wide"><img src="/images/atronos-forge/dm-battle-desktop.webp" [alt]="i18n.t('detail.alt.dm')" width="2880" height="1800" loading="lazy" /><figcaption>{{ i18n.t('detail.caption.dm') }}</figcaption></figure>
+			<div class="detail-video-wide">
+				<app-showcase-video
+					variant="wide"
+					webmSrc="/videos/atronos-forge/dm-battle-loop.webm"
+					mp4Src="/videos/atronos-forge/dm-battle-loop.mp4"
+					posterSrc="/images/atronos-forge/dm-battle-poster.webp"
+					[width]="1280"
+					[height]="760"
+					[caption]="i18n.t('detail.video.dmCaption')"
+					[ariaLabel]="i18n.t('detail.video.dmAria')"
+					[playLabel]="i18n.t('detail.video.play')"
+					[pauseLabel]="i18n.t('detail.video.pause')"
+					[reducedMotionLabel]="i18n.t('detail.video.reducedMotion')"
+				/>
+			</div>
 		</section>
 
 		<section aria-labelledby="architecture-heading" class="detail-section">
