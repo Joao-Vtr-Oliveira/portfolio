@@ -64,6 +64,8 @@ describe('Projects', () => {
 		const dialog = document.querySelector('mat-dialog-container');
 		expect(dialog?.textContent).toContain('Dungeon Master');
 		expect(dialog?.textContent).toContain('IndexedDB');
+		expect(dialog?.querySelector('img[src="/images/atronos-forge/player-bolo-mobile.webp"]')?.getAttribute('alt'))
+			.toContain('Bolo Mármore');
 		expect(dialog?.querySelector('img[src="/images/atronos-forge/dm-battle-desktop.webp"]'))
 			.toBeTruthy();
 		expect(dialog?.querySelector('img[src="/images/atronos-forge/hub.webp"]')?.getAttribute('alt'))
@@ -91,6 +93,8 @@ describe('Projects', () => {
 		const dialog = document.querySelector('mat-dialog-container');
 		expect(dialog?.querySelector('img[src="/images/atronos-forge/hub.webp"]')?.getAttribute('alt'))
 			.toContain('in English');
+		expect(dialog?.querySelector('img[src="/images/atronos-forge/player-bolo-mobile.webp"]')?.getAttribute('alt'))
+			.toContain('organized Markdown notes');
 		expect(dialog?.querySelector('img[src="/images/atronos-forge/dm-battle-desktop.webp"]')?.getAttribute('alt'))
 			.toContain('Bridge of the Cinder Watch');
 		expect(dialog?.querySelector('.sv-control')?.textContent?.trim()).toBe('Play');
