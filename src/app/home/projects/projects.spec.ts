@@ -100,4 +100,51 @@ describe('Projects', () => {
 		expect(dialog?.querySelector('.sv-control')?.textContent?.trim()).toBe('Play');
 		dialog?.querySelector<HTMLButtonElement>('.detail-close')?.click();
 	});
+
+	it('presents Check & Tick as a dedicated featured showcase linking to the live app', () => {
+		const ctFeature = fixture.nativeElement.querySelector('.checktick-feature');
+		expect(ctFeature).toBeTruthy();
+		expect(ctFeature?.textContent).toContain('Check & Tick');
+		expect(ctFeature?.querySelector('a')?.getAttribute('href')).toBe('https://check-tick.vercel.app');
+		expect(ctFeature?.querySelector('img[src="/images/check-tick/dashboard-desktop.webp"]')).toBeTruthy();
+		expect(ctFeature?.querySelector('img[src="/images/check-tick/execution-mobile.webp"]')).toBeTruthy();
+	});
+
+	it('opens the Check & Tick deep dive with real HiDPI screenshots and localized Portuguese copy', async () => {
+		fixture.nativeElement.querySelector('.checktick-button').click();
+		await fixture.whenStable();
+		fixture.detectChanges();
+		const dialog = document.querySelector('mat-dialog-container');
+		expect(dialog?.textContent).toContain('Check & Tick');
+		expect(dialog?.textContent).toContain('Cloudflare R2');
+		expect(dialog?.textContent).toContain('IndexedDB');
+		expect(dialog?.querySelector('img[src="/images/check-tick/templates-preview-desktop.webp"]')?.getAttribute('alt'))
+			.toContain('Vistoria residencial — Casa');
+		expect(dialog?.querySelector('img[src="/images/check-tick/execution-desktop.webp"]')?.getAttribute('alt'))
+			.toContain('Residência Rua das Acácias');
+		expect(dialog?.querySelector('img[src="/images/check-tick/execution-mobile.webp"]')?.getAttribute('alt'))
+			.toContain('390px');
+		expect(dialog?.querySelector('img[src="/images/check-tick/dashboard-mobile.webp"]')?.getAttribute('alt'))
+			.toContain('Continue de onde parou');
+		expect(dialog?.querySelector('img[src="/images/check-tick/report-detail-desktop.webp"]')?.getAttribute('alt'))
+			.toContain('Toyota Corolla XEi 2.0');
+		expect(dialog?.querySelector('a[href="https://check-tick.vercel.app"]')).toBeTruthy();
+		expect(dialog?.querySelector('a[href="https://check-tick.vercel.app/guide"]')).toBeTruthy();
+		dialog?.querySelector<HTMLButtonElement>('.detail-close')?.click();
+	});
+
+	it('localizes Check & Tick modal headings and alt texts in English', async () => {
+		component.i18n.setFromUrl('/en');
+		fixture.detectChanges();
+		fixture.nativeElement.querySelector('.checktick-button').click();
+		await fixture.whenStable();
+		fixture.detectChanges();
+		const dialog = document.querySelector('mat-dialog-container');
+		expect(dialog?.textContent).toContain('Versioned template library');
+		expect(dialog?.querySelector('img[src="/images/check-tick/templates-preview-desktop.webp"]')?.getAttribute('alt'))
+			.toContain('Two-level collapsible template preview modal');
+		expect(dialog?.querySelector('img[src="/images/check-tick/report-detail-desktop.webp"]')?.getAttribute('alt'))
+			.toContain('immutable v1 PDF');
+		dialog?.querySelector<HTMLButtonElement>('.detail-close')?.click();
+	});
 });

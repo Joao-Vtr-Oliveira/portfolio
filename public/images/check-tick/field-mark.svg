@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" role="img" aria-labelledby="title desc">
+  <title id="title">Execução em campo offline-first</title>
+  <desc id="desc">Ícone de checklist mobile offline com confirmação no estilo Field Stamp.</desc>
+  <rect x="10" y="10" width="124" height="124" rx="28" fill="#15313A" stroke="#2d525d" stroke-width="3"/>
+  <rect x="42" y="26" width="60" height="92" rx="14" fill="#0f2329" stroke="#F5F8F7" stroke-width="4"/>
+  <path d="M64 36h16" stroke="#6b898a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M55 62l8 8 18-19" fill="none" stroke="#39b59a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 86h34M55 98h22" stroke="#9db6be" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="96" cy="96" r="14" fill="#D95334"/>
+  <path d="M90 96l4 4 8-8" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

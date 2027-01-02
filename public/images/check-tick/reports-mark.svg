@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" role="img" aria-labelledby="title desc">
+  <title id="title">Relatórios PDF oficiais</title>
+  <desc id="desc">Ícone de relatório PDF arquivado e verificado no estilo Field Stamp.</desc>
+  <rect x="10" y="10" width="124" height="124" rx="28" fill="#15313A" stroke="#2d525d" stroke-width="3"/>
+  <path d="M42 28h40l20 20v68H42V28Z" fill="#0f2329" stroke="#F5F8F7" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M82 28v20h20" fill="none" stroke="#F5F8F7" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M54 64h36M54 78h36M54 92h22" stroke="#9db6be" stroke-width="5" stroke-linecap="round"/>
+  <rect x="78" y="84" width="32" height="28" rx="7" fill="#D95334"/>
+  <path d="M85 98l6 6 12-13" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -26,9 +26,9 @@ export class Introduction {
 
 	readonly clock = signal(clockFormat.format(new Date()));
 
-	/** Featured platform plus the standalone projects. */
+	/** Featured platforms (Atronos Forge and Check & Tick) plus the standalone projects. */
 	readonly stats = computed(() => [
-		{ value: getProjects(this.i18n.locale()).length + 1, label: this.i18n.t('hero.stat.projects') },
+		{ value: getProjects(this.i18n.locale()).length + 2, label: this.i18n.t('hero.stat.projects') },
 		{ value: 3, label: this.i18n.t('hero.stat.products') },
 		{ value: 3, label: this.i18n.t('hero.stat.langs') },
 	]);
