@@ -1,0 +1,124 @@
+<div class="checktick-detail">
+	<header class="detail-header">
+		<div>
+			<p class="detail-kicker">{{ i18n.t('ctDetail.kicker') }}</p>
+			<h2 mat-dialog-title id="checktick-detail-title">Check &amp; Tick</h2>
+		</div>
+		<button type="button" class="detail-close" [attr.aria-label]="i18n.t('ctDetail.close')" (click)="dialogRef.close()">✕</button>
+	</header>
+	<mat-dialog-content class="detail-content">
+		<p class="detail-lead">{{ i18n.t('ctDetail.lead') }}</p>
+
+		<section aria-labelledby="ct-templates-heading" class="detail-section">
+			<div class="detail-heading">
+				<img src="/images/check-tick/templates-mark.svg" width="42" height="42" alt="" />
+				<div>
+					<span>01 / {{ i18n.t('ctDetail.templates') }}</span>
+					<h3 id="ct-templates-heading">{{ i18n.t('ctDetail.templatesTitle') }}</h3>
+				</div>
+			</div>
+			<p>{{ i18n.t('ctDetail.templatesText') }}</p>
+			<figure class="detail-wide">
+				<img
+					src="/images/check-tick/templates-preview-desktop.webp"
+					[alt]="i18n.t('ctDetail.alt.templates')"
+					width="2880"
+					height="1800"
+					loading="lazy"
+				/>
+				<figcaption>{{ i18n.t('ctDetail.caption.templates') }}</figcaption>
+			</figure>
+		</section>
+
+		<section aria-labelledby="ct-field-heading" class="detail-section">
+			<div class="detail-heading">
+				<img src="/images/check-tick/field-mark.svg" width="42" height="42" alt="" />
+				<div>
+					<span>02 / {{ i18n.t('ctDetail.field') }}</span>
+					<h3 id="ct-field-heading">{{ i18n.t('ctDetail.fieldTitle') }}</h3>
+				</div>
+			</div>
+			<p>{{ i18n.t('ctDetail.fieldText') }}</p>
+			<figure class="detail-wide">
+				<img
+					src="/images/check-tick/execution-desktop.webp"
+					[alt]="i18n.t('ctDetail.alt.executionDesktop')"
+					width="2880"
+					height="1800"
+					loading="lazy"
+				/>
+				<figcaption>{{ i18n.t('ctDetail.caption.executionDesktop') }}</figcaption>
+			</figure>
+			<div class="detail-media-pair">
+				<figure class="detail-mobile">
+					<img
+						src="/images/check-tick/execution-mobile.webp"
+						[alt]="i18n.t('ctDetail.alt.executionMobile')"
+						width="780"
+						height="1688"
+						loading="lazy"
+					/>
+					<figcaption>{{ i18n.t('ctDetail.caption.executionMobile') }}</figcaption>
+				</figure>
+				<figure class="detail-mobile">
+					<img
+						src="/images/check-tick/dashboard-mobile.webp"
+						[alt]="i18n.t('ctDetail.alt.dashboardMobile')"
+						width="780"
+						height="1688"
+						loading="lazy"
+					/>
+					<figcaption>{{ i18n.t('ctDetail.caption.dashboardMobile') }}</figcaption>
+				</figure>
+			</div>
+		</section>
+
+		<section aria-labelledby="ct-reports-heading" class="detail-section">
+			<div class="detail-heading">
+				<img src="/images/check-tick/reports-mark.svg" width="42" height="42" alt="" />
+				<div>
+					<span>03 / {{ i18n.t('ctDetail.reports') }}</span>
+					<h3 id="ct-reports-heading">{{ i18n.t('ctDetail.reportsTitle') }}</h3>
+				</div>
+			</div>
+			<p>{{ i18n.t('ctDetail.reportsText') }}</p>
+			<figure class="detail-wide">
+				<img
+					src="/images/check-tick/report-detail-desktop.webp"
+					[alt]="i18n.t('ctDetail.alt.reportDetail')"
+					width="2880"
+					height="1800"
+					loading="lazy"
+				/>
+				<figcaption>{{ i18n.t('ctDetail.caption.reportDetail') }}</figcaption>
+			</figure>
+		</section>
+
+		<section aria-labelledby="ct-architecture-heading" class="detail-section">
+			<p class="detail-kicker">{{ i18n.t('detail.decisions') }}</p>
+			<h3 id="ct-architecture-heading">{{ i18n.t('ctDetail.architecture') }}</h3>
+			<ul class="detail-decisions">
+				<li>{{ i18n.t('ctDetail.decision.offline') }}</li>
+				<li>{{ i18n.t('ctDetail.decision.immutability') }}</li>
+				<li>{{ i18n.t('ctDetail.decision.multitenant') }}</li>
+				<li>{{ i18n.t('ctDetail.decision.boundaries') }}</li>
+			</ul>
+			<p class="detail-stack">{{ i18n.t('ctDetail.stack') }}</p>
+		</section>
+
+		<section aria-labelledby="ct-practice-heading" class="detail-section">
+			<p class="detail-kicker">{{ i18n.t('detail.beyond') }}</p>
+			<h3 id="ct-practice-heading">{{ i18n.t('ctDetail.practice') }}</h3>
+			<ul class="detail-decisions">
+				<li>{{ i18n.t('ctDetail.practice.media') }}</li>
+				<li>{{ i18n.t('ctDetail.practice.billing') }}</li>
+				<li>{{ i18n.t('ctDetail.practice.wayline') }}</li>
+				<li>{{ i18n.t('ctDetail.practice.verification') }}</li>
+			</ul>
+		</section>
+	</mat-dialog-content>
+	<footer class="detail-footer">
+		<a href="https://check-tick.vercel.app" target="_blank" rel="noopener noreferrer">{{ i18n.t('ctDetail.appCta') }} ↗</a>
+		<a href="https://check-tick.vercel.app/guide" target="_blank" rel="noopener noreferrer">{{ i18n.t('ctDetail.guideCta') }} ↗</a>
+	</footer>
+</div>

@@ -34,6 +34,12 @@ export class Projects {
 		{ name: 'Dungeon Master', mark: '/images/atronos-forge/dm-mark.svg' },
 	];
 
+	readonly checkTickPillars = [
+		{ key: 'checktick.pillar.templates', mark: '/images/check-tick/templates-mark.svg' },
+		{ key: 'checktick.pillar.field', mark: '/images/check-tick/field-mark.svg' },
+		{ key: 'checktick.pillar.reports', mark: '/images/check-tick/reports-mark.svg' },
+	];
+
 	async openAtronosDetail(): Promise<void> {
 		const { AtronosDetail } = await import('./atronos-detail');
 		this.dialog.open(AtronosDetail, {
@@ -43,6 +49,20 @@ export class Projects {
 			autoFocus: 'first-heading',
 			restoreFocus: true,
 			ariaLabelledBy: 'atronos-detail-title',
+			panelClass: 'forge-dialog',
+			backdropClass: 'forge-backdrop',
+		});
+	}
+
+	async openCheckTickDetail(): Promise<void> {
+		const { CheckTickDetail } = await import('./checktick-detail');
+		this.dialog.open(CheckTickDetail, {
+			width: 'min(1240px, calc(100vw - 24px))',
+			maxWidth: 'none',
+			maxHeight: 'min(90dvh, 1000px)',
+			autoFocus: 'first-heading',
+			restoreFocus: true,
+			ariaLabelledBy: 'checktick-detail-title',
 			panelClass: 'forge-dialog',
 			backdropClass: 'forge-backdrop',
 		});

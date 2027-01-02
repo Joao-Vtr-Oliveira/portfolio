@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Check &amp; Tick</title>
+  <desc id="desc">Logo horizontal Check &amp; Tick em fundo escuro com selo Field Stamp.</desc>
+  <rect width="1200" height="320" rx="48" fill="#0f1e24"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="46.5" fill="none" stroke="#28464f" stroke-width="3"/>
+  <g transform="translate(64 52) scale(1.5)">
+    <rect x="6" y="6" width="132" height="132" rx="22" fill="#15313A" stroke="#2e5460" stroke-width="2.5"/>
+    <path d="M90 36H56C39 36 32 45 32 62V84C32 101 39 110 56 110H84" fill="none" stroke="#F5F8F7" stroke-width="12" stroke-linecap="square"/>
+    <path d="M74 54H112M93 54V96" fill="none" stroke="#F5F8F7" stroke-width="9" stroke-linecap="square"/>
+    <rect x="82" y="90" width="38" height="34" rx="7" fill="#D95334"/>
+    <path d="M90 106L98 114L112 99" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="348" y="196" fill="#F5F8F7" font-family="'Bricolage Grotesque', 'Space Grotesk', system-ui, -apple-system, sans-serif" font-size="96" font-weight="700" letter-spacing="-2">Check &amp; Tick</text>
+  <path d="M352 228h560" stroke="#D95334" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -6,50 +6,97 @@
 			<p class="sec-lede" appReveal="140">{{ i18n.t('projects.intro') }}</p>
 		</div>
 
-		<article class="forge-feature bezel" aria-labelledby="forge-title" appReveal>
-			<div class="bezel__core forge__core">
-				<div class="forge__copy">
-					<p class="forge__kicker"><span class="dot" aria-hidden="true"></span>{{ i18n.t('projects.featured') }} · {{ i18n.t('forge.kicker') }}</p>
-					<img class="forge__wordmark" src="/images/atronos-forge/wordmark.svg" alt="" width="1200" height="320" />
-					<h3 id="forge-title" class="sr-only">Atronos Forge</h3>
-					<p class="forge__tagline">{{ i18n.t('forge.tagline') }}</p>
-					<p class="forge__summary">{{ i18n.t('forge.summary') }}</p>
+		<div class="featured-stack">
+			<article class="forge-feature bezel" aria-labelledby="forge-title" appReveal>
+				<div class="bezel__core forge__core">
+					<div class="forge__copy">
+						<p class="forge__kicker"><span class="dot" aria-hidden="true"></span>{{ i18n.t('projects.featured') }} · {{ i18n.t('forge.kicker') }}</p>
+						<img class="forge__wordmark" src="/images/atronos-forge/wordmark.svg" alt="" width="1200" height="320" />
+						<h3 id="forge-title" class="sr-only">Atronos Forge</h3>
+						<p class="forge__tagline">{{ i18n.t('forge.tagline') }}</p>
+						<p class="forge__summary">{{ i18n.t('forge.summary') }}</p>
 
-					<ul class="forge__products">
-						@for (product of forgeProducts; track product.name) {
-							<li><img [src]="product.mark" alt="" width="28" height="28" />{{ product.name }}</li>
-						}
-					</ul>
+						<ul class="forge__products">
+							@for (product of forgeProducts; track product.name) {
+								<li><img [src]="product.mark" alt="" width="28" height="28" />{{ product.name }}</li>
+							}
+						</ul>
 
-					<div class="chips forge__chips">
-						<span class="chip">Angular + TypeScript</span>
-						<span class="chip">Supabase + PostgreSQL</span>
-						<span class="chip">Edge Functions + RLS</span>
-						<span class="chip">PT-BR · EN · ES</span>
+						<div class="chips forge__chips">
+							<span class="chip">Angular + TypeScript</span>
+							<span class="chip">Supabase + PostgreSQL</span>
+							<span class="chip">Edge Functions + RLS</span>
+							<span class="chip">PT-BR · EN · ES</span>
+						</div>
+
+						<div class="forge__actions">
+							<a class="btn btn--ghost" appMagnetic href="https://atronos-forge.com" target="_blank" rel="noopener noreferrer">
+								{{ i18n.t('forge.hub') }}
+								<span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7m0 0H5.5m6 0v6" /></svg></span>
+							</a>
+							<button type="button" class="btn btn--primary forge-button" appMagnetic (click)="openAtronosDetail()">
+								{{ i18n.t('forge.explore') }}
+								<span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10m0 0L9 4m4 4-4 4" /></svg></span>
+							</button>
+						</div>
 					</div>
 
-					<div class="forge__actions">
-						<a class="btn btn--ghost" appMagnetic href="https://atronos-forge.com" target="_blank" rel="noopener noreferrer">
-							{{ i18n.t('forge.hub') }}
-							<span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7m0 0H5.5m6 0v6" /></svg></span>
-						</a>
-						<button type="button" class="btn btn--primary forge-button" appMagnetic (click)="openAtronosDetail()">
-							{{ i18n.t('forge.explore') }}
-							<span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10m0 0L9 4m4 4-4 4" /></svg></span>
-						</button>
+					<div class="forge__stage" aria-hidden="true">
+						<div class="forge__glow"></div>
+						<img class="forge__desk" src="/images/atronos-forge/hub.webp" alt="" width="2880" height="1920" loading="lazy" />
+						<div class="forge__phone">
+							<img src="/images/atronos-forge/player-play-mobile.webp" alt="" width="780" height="1688" loading="lazy" />
+						</div>
+						<span class="forge__label">PLAYER / MOBILE-FIRST</span>
 					</div>
 				</div>
+			</article>
 
-				<div class="forge__stage" aria-hidden="true">
-					<div class="forge__glow"></div>
-					<img class="forge__desk" src="/images/atronos-forge/hub.webp" alt="" width="2880" height="1920" loading="lazy" />
-					<div class="forge__phone">
-						<img src="/images/atronos-forge/player-play-mobile.webp" alt="" width="780" height="1688" loading="lazy" />
+			<article class="checktick-feature bezel" aria-labelledby="checktick-title" appReveal>
+				<div class="bezel__core forge__core checktick__core">
+					<div class="forge__copy">
+						<p class="forge__kicker"><span class="dot dot--checktick" aria-hidden="true"></span>{{ i18n.t('projects.featured') }} · {{ i18n.t('checktick.kicker') }}</p>
+						<img class="forge__wordmark" src="/images/check-tick/wordmark.svg" alt="" width="1200" height="320" />
+						<h3 id="checktick-title" class="sr-only">Check &amp; Tick</h3>
+						<p class="forge__tagline">{{ i18n.t('checktick.tagline') }}</p>
+						<p class="forge__summary">{{ i18n.t('checktick.summary') }}</p>
+
+						<ul class="forge__products">
+							@for (pillar of checkTickPillars; track pillar.key) {
+								<li><img [src]="pillar.mark" alt="" width="28" height="28" />{{ i18n.t(pillar.key) }}</li>
+							}
+						</ul>
+
+						<div class="chips forge__chips">
+							<span class="chip">Angular + TypeScript</span>
+							<span class="chip">Node.js + PostgreSQL / RLS</span>
+							<span class="chip">Cloudflare R2 + IndexedDB</span>
+							<span class="chip">Stripe · PT-BR · EN · ES</span>
+						</div>
+
+						<div class="forge__actions">
+							<a class="btn btn--ghost" appMagnetic href="https://check-tick.vercel.app" target="_blank" rel="noopener noreferrer">
+								{{ i18n.t('checktick.app') }}
+								<span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7m0 0H5.5m6 0v6" /></svg></span>
+							</a>
+							<button type="button" class="btn btn--primary checktick-button" appMagnetic (click)="openCheckTickDetail()">
+								{{ i18n.t('checktick.explore') }}
+								<span class="btn__ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10m0 0L9 4m4 4-4 4" /></svg></span>
+							</button>
+						</div>
 					</div>
-					<span class="forge__label">PLAYER / MOBILE-FIRST</span>
+
+					<div class="forge__stage checktick__stage" aria-hidden="true">
+						<div class="forge__glow checktick__glow"></div>
+						<img class="forge__desk" src="/images/check-tick/dashboard-desktop.webp" alt="" width="2880" height="1920" loading="lazy" />
+						<div class="forge__phone">
+							<img src="/images/check-tick/execution-mobile.webp" alt="" width="780" height="1688" loading="lazy" />
+						</div>
+						<span class="forge__label">PWA / OFFLINE-FIRST</span>
+					</div>
 				</div>
-			</div>
-		</article>
+			</article>
+		</div>
 
 		<div class="work__more" appReveal>
 			<span>{{ i18n.t('projects.more') }}</span>
